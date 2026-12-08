@@ -21,6 +21,7 @@ A complete, standalone, zero-paid-SaaS engineering skill package covering the fu
 | Task / Need | Load This Reference / Script |
 | :--- | :--- |
 | **Smooth-Skinned 25–59 bone rigging & zero-seam weighting** | [`references/01_SMOOTH_SKINNED_RIGGING_MANUAL.md`](references/01_SMOOTH_SKINNED_RIGGING_MANUAL.md) |
+| **Custom Rigging & Anatomical Part-Decomposition Theory + Math** | [`references/05_CUSTOM_RIGGING_AND_ANATOMY_DECOMPOSITION_PLAYBOOK.md`](references/05_CUSTOM_RIGGING_AND_ANATOMY_DECOMPOSITION_PLAYBOOK.md) + [`scripts/custom-rigging/`](scripts/custom-rigging/) |
 | **30-FPS 8-Clip authoring, 4-phase strike envelope & `ClipsV3`** | [`references/02_ANIMATION_AUTHORING_AND_CLIPSV3.md`](references/02_ANIMATION_AUTHORING_AND_CLIPSV3.md) |
 | **Animation ↔ VFX Synchronization (Bone-Proxy, Markers, 1.5s Charge, Hitstop, Trails, 3D Phantom Weapons)** | [`references/03_ANIMATION_VFX_SYNC_PLAYBOOK.md`](references/03_ANIMATION_VFX_SYNC_PLAYBOOK.md) |
 | **Troubleshooting & Top 20 Production Traps** | [`references/04_TROUBLESHOOTING_AND_TRAPS.md`](references/04_TROUBLESHOOTING_AND_TRAPS.md) |
@@ -30,7 +31,7 @@ A complete, standalone, zero-paid-SaaS engineering skill package covering the fu
 | **Roblox `Animator` / `AnimationTrack` / Server Authority Playback** | [`references/roblox-animation-vfx/full.md`](references/roblox-animation-vfx/full.md) |
 | **VFX Design, Craft, Motion, Meshes, Flipbooks, Explosions & Camera** | [`references/roblox-animation-vfx/vfx-design.md`](references/roblox-animation-vfx/vfx-design.md), [`vfx-craft.md`](references/roblox-animation-vfx/vfx-craft.md), [`vfx-motion.md`](references/roblox-animation-vfx/vfx-motion.md), [`vfx-mesh-shapes.md`](references/roblox-animation-vfx/vfx-mesh-shapes.md), [`vfx-camera-world.md`](references/roblox-animation-vfx/vfx-camera-world.md) |
 | **Production Luau Runtime Templates (`--!strict` + `--!native`)** | [`templates/luau/SkinAnimationSampler.luau`](templates/luau/SkinAnimationSampler.luau), [`AnimationVFXSyncBridge.luau`](templates/luau/AnimationVFXSyncBridge.luau), [`EmitVFX.luau`](templates/luau/EmitVFX.luau), [`AnimatorTrackController.luau`](templates/luau/AnimatorTrackController.luau) |
-| **Blender Headless Rigging, Animation, Seam Audit & ClipsV3 Scripts** | [`scripts/blender-character-rigging/`](scripts/blender-character-rigging/), [`scripts/blender-animation/`](scripts/blender-animation/), [`scripts/blender-facial-shapekeys/`](scripts/blender-facial-shapekeys/), [`scripts/skinned-pipeline/`](scripts/skinned-pipeline/) |
+| **Blender Headless Rigging, Custom Auto-Rigging, Animation, Seam Audit & ClipsV3 Scripts** | [`scripts/custom-rigging/`](scripts/custom-rigging/), [`scripts/blender-character-rigging/`](scripts/blender-character-rigging/), [`scripts/blender-animation/`](scripts/blender-animation/), [`scripts/blender-facial-shapekeys/`](scripts/blender-facial-shapekeys/), [`scripts/skinned-pipeline/`](scripts/skinned-pipeline/) |
 | **Headless Roblox KeyframeSequence & Studio AgentKit Scripts** | [`scripts/roblox-headless/`](scripts/roblox-headless/), [`scripts/scenario-roblox-animation/`](scripts/scenario-roblox-animation/) |
 
 ---

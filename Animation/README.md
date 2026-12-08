@@ -67,11 +67,13 @@ Animation/
 │   ├── 02_ANIMATION_AUTHORING_AND_CLIPSV3.md    # Cẩm nang làm 8-Clip 30-FPS, 4-Phase Envelope & format ClipsV3
 │   ├── 03_ANIMATION_VFX_SYNC_PLAYBOOK.md        # ⭐ Cẩm nang ĐỒNG BỘ ANIMATION ↔ VFX ĐẦY ĐỦ (6 trụ cột)
 │   ├── 04_TROUBLESHOOTING_AND_TRAPS.md          # Top 20 lỗi production & cách sửa dứt điểm
+│   ├── 05_CUSTOM_RIGGING_AND_ANATOMY_DECOMPOSITION_PLAYBOOK.md # ⭐ Lý thuyết & toán học phân tích bộ phận + Custom Rig đa hệ loài/nhân vật/mecha
 │   ├── CONSOLIDATED_CRAFT_MANUAL.md             # Tài liệu kỹ thuật đầy đủ Blender + Roblox Headless + Studio
 │   ├── roblox-animation/                        # Pose JSON mẫu (punch, roundhouse, wave, uppercut), pose-recipes, studio-binder, traps
 │   ├── roblox-animation-vfx/                    # Toàn bộ deep references: character/creature anim, full.md, vfx-design/craft/motion/mesh/explosions/textures/camera
 │   └── scenario-roblox-animation/               # Procedures, characters, critique, expert-notes, gui-paths, sources
 ├── scripts/
+│   ├── custom-rigging/                          # custom_auto_rigger_reference.py, tentacle_kdtree_seam_repair.py, quadruped_rig.py
 │   ├── blender-character-rigging/               # _bpyx.py, rigify_build.py, bind_mesh.py, rig_check.py, stress_poses.py
 │   ├── blender-animation/                       # _bpyx.py, bake_action.py, loop_check.py, retarget.py
 │   ├── blender-facial-shapekeys/                # _bpyx.py, shapekeys.py

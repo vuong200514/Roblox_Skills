@@ -68,6 +68,7 @@ Animation/
 │   ├── 03_ANIMATION_VFX_SYNC_PLAYBOOK.md        # ⭐ Cẩm nang ĐỒNG BỘ ANIMATION ↔ VFX ĐẦY ĐỦ (6 trụ cột)
 │   ├── 04_TROUBLESHOOTING_AND_TRAPS.md          # Top 20 lỗi production & cách sửa dứt điểm
 │   ├── 05_CUSTOM_RIGGING_AND_ANATOMY_DECOMPOSITION_PLAYBOOK.md # ⭐ Lý thuyết & toán học phân tích bộ phận + Custom Rig đa hệ loài/nhân vật/mecha
+│   ├── 06_V27_RIGGING_CLIPSV3_SYNC_PLAYBOOK.md  # ⭐ Playbook V27 Rigging 6 Biome (126 form), Bone Regex, 27 SkinAnchor, C_B2R + <7h Binary & Launch Checklist
 │   ├── CONSOLIDATED_CRAFT_MANUAL.md             # Tài liệu kỹ thuật đầy đủ Blender + Roblox Headless + Studio
 │   ├── roblox-animation/                        # Pose JSON mẫu (punch, roundhouse, wave, uppercut), pose-recipes, studio-binder, traps
 │   ├── roblox-animation-vfx/                    # Toàn bộ deep references: character/creature anim, full.md, vfx-design/craft/motion/mesh/explosions/textures/camera

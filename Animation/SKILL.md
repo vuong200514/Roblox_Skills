@@ -20,10 +20,13 @@ A complete, standalone, zero-paid-SaaS engineering skill package covering the fu
 
 | Task / Need | Load This Reference / Script |
 | :--- | :--- |
+| **Humanoid / Player Native Roblox R15 Avatar Pipeline & Motion Knowledge Base (Separate Folder — Zero Overlap with Custom Creature Rigs)** | [`humanoid-r15/SKILL.md`](humanoid-r15/SKILL.md) + [`humanoid-r15/knowledge/`](humanoid-r15/knowledge/) |
 | **Smooth-Skinned 25–59 bone rigging & zero-seam weighting** | [`references/01_SMOOTH_SKINNED_RIGGING_MANUAL.md`](references/01_SMOOTH_SKINNED_RIGGING_MANUAL.md) |
 | **Custom Rigging & Anatomical Part-Decomposition Theory + Math** | [`references/05_CUSTOM_RIGGING_AND_ANATOMY_DECOMPOSITION_PLAYBOOK.md`](references/05_CUSTOM_RIGGING_AND_ANATOMY_DECOMPOSITION_PLAYBOOK.md) + [`scripts/custom-rigging/`](scripts/custom-rigging/) |
 | **30-FPS 8-Clip authoring, 4-phase strike envelope & `ClipsV3`** | [`references/02_ANIMATION_AUTHORING_AND_CLIPSV3.md`](references/02_ANIMATION_AUTHORING_AND_CLIPSV3.md) |
 | **Animation ↔ VFX Synchronization (Bone-Proxy, Markers, 1.5s Charge, Hitstop, Trails, 3D Phantom Weapons)** | [`references/03_ANIMATION_VFX_SYNC_PLAYBOOK.md`](references/03_ANIMATION_VFX_SYNC_PLAYBOOK.md) |
+| **V27 Multi-Biome Rigging (`27–50+` Bones), `ClipsV3` `<7h` Binary Packing, Bone Regex & Runtime Sync** | [`references/06_V27_RIGGING_CLIPSV3_SYNC_PLAYBOOK.md`](references/06_V27_RIGGING_CLIPSV3_SYNC_PLAYBOOK.md) |
+| **Upstream 3D Creature & Pet Modeling Pipeline (Conformal V26/V29 & 12-Gate QA)** | [`../3DModeling/SKILL.md`](../3DModeling/SKILL.md) |
 | **Troubleshooting & Top 20 Production Traps** | [`references/04_TROUBLESHOOTING_AND_TRAPS.md`](references/04_TROUBLESHOOTING_AND_TRAPS.md) |
 | **Deep Blender + Headless Roblox + Studio Craft Manual** | [`references/CONSOLIDATED_CRAFT_MANUAL.md`](references/CONSOLIDATED_CRAFT_MANUAL.md) |
 | **Human R15/R6 Character Animation & Pose Recipes** | [`references/roblox-animation-vfx/character-animation.md`](references/roblox-animation-vfx/character-animation.md), [`references/roblox-animation/pose-recipes.md`](references/roblox-animation/pose-recipes.md) |
@@ -63,7 +66,9 @@ A complete, standalone, zero-paid-SaaS engineering skill package covering the fu
    - **Hitstop Impact Lock (`35–56%`):** Crisp impact plateau (`jaw_close_deg` flush without over-closing; pair with client hitstop `timeScale = 0.14` + VFX freeze!).
    - **Follow-Through & Recovery (`56–100%`):** Weighted recoil settling cleanly into idle.
    - Each combo step (`Combo1`, `Combo2`, `Combo3`) MUST read with a distinct anatomical silhouette.
-3. **Blender 5.x Action Slots Safety:**
+3. **Exact Blender → Roblox Conjugation (`C_B2R`) & `<7h` Buffer Format:**
+   - Conjugate every sampled pose matrix with `C_B2R` (`(x, y_fwd, z_up) → (x, z_up, -y_fwd)`), hemisphere-lock `qw >= 0`, conjugate bone pivots (`pos = px + q·pivot`), and pack `struct.pack("<7h", round(pos*8192), round(quat*32767))` (`14 bytes/joint/frame`) → Base64 → Luau `{ Joints, Base64, Count, Duration }` (keep **100% lossless 30-FPS frames** on all 5 combat clips; cyclic swim clips use half-rate + 4-pt Catmull-Rom; see [`references/06_V27_RIGGING_CLIPSV3_SYNC_PLAYBOOK.md`](references/06_V27_RIGGING_CLIPSV3_SYNC_PLAYBOOK.md)).
+4. **Blender 5.x Action Slots Safety:**
    - In Blender 5.x, `Action` data uses **layered `ActionSlot` / `Channelbag`** APIs (`action.layers -> strips -> channelbags`). Always check API wrappers in `scripts/blender-animation/_bpyx.py` and `references/CONSOLIDATED_CRAFT_MANUAL.md`.
 
 ---

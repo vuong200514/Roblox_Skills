@@ -1,0 +1,28 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# Rendered/mastered audio scratch
+renders/
+exports/
+tmp/
+_tmp/
+
+# Machine-local config & secrets (NEVER commit)
+LOCAL.md
+.env
+.env.*
+*.cookie
+*secret*
+asset_ids*.json
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
